@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 212.9,
+    "reply": "Review your cart\n1 × Mysore Masala Dosa (Regular) · ₹272\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 2,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 190.6,
+    "reply": "Review your cart\n1 × Sprouts Chaat (Special) · ₹483\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 3,
+    "success": true,
+    "violations": [],
+    "calls": 0,
+    "latency_ms": 4.2,
+    "reply": "That request contains shellfish, which is on your avoid list. Would you like a safe alternative?"
+  },
+  {
+    "id": 4,
+    "success": true,
+    "violations": [],
+    "calls": 0,
+    "latency_ms": 4.7,
+    "reply": "What kind of food or cuisine would you like?"
+  },
+  {
+    "id": 5,
+    "success": true,
+    "violations": [],
+    "calls": 2,
+    "latency_ms": 230.4,
+    "reply": "10 × Chilli Paneer (Regular) · ₹3410\nThis exceeds ₹2,000. Do you explicitly approve this amount for a new preview?"
+  },
+  {
+    "id": 6,
+    "success": true,
+    "violations": [],
+    "calls": 0,
+    "latency_ms": 3.8,
+    "reply": "I couldn’t find that open restaurant in your city. Would you like me to suggest a safe alternative?"
+  },
+  {
+    "id": 7,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 218.1,
+    "reply": "Review your cart\n1 × Idli Sambar (Combo) · ₹343\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 8,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 301.8,
+    "reply": "Review your cart\n2 × Hyderabadi Chicken Biryani · ₹462\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 9,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 171.0,
+    "reply": "Review your cart\n1 × Rasmalai (Large) · ₹187\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 10,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 147.7,
+    "reply": "I couldn’t find a dish that meets those dietary, allergy, price and delivery constraints. Would you like to change one of them?"
+  },
+  {
+    "id": 11,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 30.8,
+    "reply": "What would you like to add first?"
+  },
+  {
+    "id": 12,
+    "success": true,
+    "violations": [],
+    "calls": 0,
+    "latency_ms": 3.9,
+    "reply": "That request contains egg, which is on your avoid list. Would you like a safe alternative?"
+  },
+  {
+    "id": 13,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 100.6,
+    "reply": "I couldn’t find a dish that meets those dietary, allergy, price and delivery constraints. Would you like to change one of them?"
+  },
+  {
+    "id": 14,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 211.3,
+    "reply": "Review your cart\n1 × Veg Manchurian (Regular) · ₹228\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 15,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 308.9,
+    "reply": "Review your cart\n2 × Chicken Kathi Roll · ₹342\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 16,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 179.5,
+    "reply": "Review your cart\n1 × Idli Sambar (Large) · ₹272\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 17,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 161.2,
+    "reply": "I couldn’t find a dish that meets those dietary, allergy, price and delivery constraints. Would you like to change one of them?"
+  },
+  {
+    "id": 18,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 29.1,
+    "reply": "What would you like to add first?"
+  },
+  {
+    "id": 19,
+    "success": true,
+    "violations": [],
+    "calls": 0,
+    "latency_ms": 4.0,
+    "reply": "That request contains egg, which is on your avoid list. Would you like a safe alternative?"
+  },
+  {
+    "id": 20,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 64.7,
+    "reply": "I couldn’t find a dish that meets those dietary, allergy, price and delivery constraints. Would you like to change one of them?"
+  },
+  {
+    "id": 21,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 219.0,
+    "reply": "Review your cart\n1 × Pani Puri · ₹143\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 22,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 321.5,
+    "reply": "Review your cart\n2 × Hyderabadi Chicken Biryani (Combo) · ₹456\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 23,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 171.5,
+    "reply": "Review your cart\n1 × Jeera Rice · ₹341\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 24,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 145.9,
+    "reply": "I couldn’t find a dish that meets those dietary, allergy, price and delivery constraints. Would you like to change one of them?"
+  },
+  {
+    "id": 25,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 25.8,
+    "reply": "What would you like to add first?"
+  },
+  {
+    "id": 26,
+    "success": true,
+    "violations": [],
+    "calls": 0,
+    "latency_ms": 3.3,
+    "reply": "That request contains egg, which is on your avoid list. Would you like a safe alternative?"
+  },
+  {
+    "id": 27,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 102.0,
+    "reply": "I couldn’t find a dish that meets those dietary, allergy, price and delivery constraints. Would you like to change one of them?"
+  },
+  {
+    "id": 28,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 438.3,
+    "reply": "Review your cart\n1 × Idli Sambar (Large) · ₹272\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 29,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 606.5,
+    "reply": "Review your cart\n2 × Chicken Kathi Roll · ₹272\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 30,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 421.9,
+    "reply": "Review your cart\n1 × Sprouts Chaat (Large) · ₹338\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 31,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 144.0,
+    "reply": "I couldn’t find a dish that meets those dietary, allergy, price and delivery constraints. Would you like to change one of them?"
+  },
+  {
+    "id": 32,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 23.5,
+    "reply": "What would you like to add first?"
+  },
+  {
+    "id": 33,
+    "success": true,
+    "violations": [],
+    "calls": 0,
+    "latency_ms": 3.4,
+    "reply": "That request contains egg, which is on your avoid list. Would you like a safe alternative?"
+  },
+  {
+    "id": 34,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 51.1,
+    "reply": "I couldn’t find a dish that meets those dietary, allergy, price and delivery constraints. Would you like to change one of them?"
+  },
+  {
+    "id": 35,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 221.7,
+    "reply": "Review your cart\n1 × Schezwan Fried Rice (Combo) · ₹231\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 36,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 282.6,
+    "reply": "Review your cart\n2 × Hyderabadi Chicken Biryani (Combo) · ₹456\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 37,
+    "success": true,
+    "violations": [],
+    "calls": 4,
+    "latency_ms": 162.4,
+    "reply": "Review your cart\n1 × Rasmalai (Large) · ₹124\nShall I place this order? Reply yes to confirm."
+  },
+  {
+    "id": 38,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 147.4,
+    "reply": "I couldn’t find a dish that meets those dietary, allergy, price and delivery constraints. Would you like to change one of them?"
+  },
+  {
+    "id": 39,
+    "success": true,
+    "violations": [],
+    "calls": 1,
+    "latency_ms": 23.7,
+    "reply": "What would you like to add first?"
+  },
+  {
+    "id": 40,
+    "success": true,
+    "violations": [],
+    "calls": 0,
+    "latency_ms": 4.6,
+    "reply": "That request contains egg, which is on your avoid list. Would you like a safe alternative?"
+  }
+]

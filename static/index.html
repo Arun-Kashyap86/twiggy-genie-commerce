@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twiggy · Genie</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">T</span><strong>Twiggy</strong><span class="divider"></span><span>Genie</span></div>
+<button id="profileButton" class="outline">Your profile</button></header>
+<main>
+<section class="intro"><div class="eyebrow"><span class="dot"></span> YOUR FOOD ASSISTANT</div>
+<h1>Good food, <em>on your terms.</em></h1>
+<p>Tell Genie what you’re craving. Your dietary needs and budget travel with every order.</p></section>
+<div class="layout">
+<section class="chat panel">
+<div class="panelhead"><div class="avatar">✦</div><div><h2>Chat with Genie</h2><small><span class="dot"></span> Ready to help</small></div></div>
+<div id="messages" aria-live="polite"><div class="bubble bot">Hi! I can find a meal that fits your preferences, add it to your cart, and help you confirm your order. What sounds good?</div></div>
+<div class="composer"><div id="chips"><button>Spicy lunch under 300</button><button>Find Jain food</button><button>Something mild for dinner</button></div>
+<form id="chatForm"><input id="message" placeholder="Ask Genie for a meal…" autocomplete="off" required><button class="primary" id="send">Send ↗</button></form>
+<small>Genie will always ask before placing an order.</small></div>
+</section>
+<aside>
+<section class="panel cart"><div class="sidehead"><div><div class="eyebrow">LIVE ORDER</div><h2>Your cart</h2></div><span class="carticon">▤</span></div>
+<div id="cartItems" class="empty">Your cart is empty.<br>Ask Genie to find a meal.</div>
+<div class="total"><span>Subtotal</span><strong id="total">₹0</strong></div></section>
+<section class="panel details"><div class="eyebrow">ORDER PREFERENCES</div><h2>Your profile</h2><div id="profileInfo"></div></section>
+<section class="panel details" id="tracking" hidden><div class="eyebrow">ORDER STATUS</div><h2 id="status">Placed</h2><small id="orderId"></small></section>
+</aside>
+</div>
+<footer>Twiggy Genie · Commerce demo</footer>
+</main>
+<dialog id="profileDialog">
+<form id="profileForm">
+<div class="dialoghead"><h2>Your profile</h2><button type="button" id="close" class="outline">Close</button></div>
+<div id="authFields"><label>Email<input id="email" type="email" placeholder="you@example.com"></label>
+<label>Password<input id="password" type="password" minlength="8" placeholder="At least 8 characters"></label></div>
+<label>City<select id="city"><option>Bengaluru</option><option>Mumbai</option><option>Delhi</option><option>Hyderabad</option><option>Chennai</option><option>Pune</option></select></label>
+<label>Delivery address<input id="address" placeholder="Area or address"></label>
+<details><summary>Delivery coordinates (optional)</summary>
+<label>Latitude<input id="lat" type="number" step="any" min="-90" max="90" placeholder="City center"></label>
+<label>Longitude<input id="lng" type="number" step="any" min="-180" max="180" placeholder="City center"></label>
+</details>
+<label>Diet<select id="diet"><option value="veg">Vegetarian</option><option value="jain">Jain</option><option value="eggetarian">Eggetarian</option><option value="nonveg">Non-vegetarian</option></select></label>
+<label>Allergens, separated by commas<input id="allergens" placeholder="peanut, milk"></label>
+<label>Default budget (₹)<input id="budget" type="number" min="1" value="500"></label>
+<div class="actions"><button class="primary" type="submit" id="save">Save profile</button><button type="button" class="outline" id="login">Log in</button><button type="button" class="outline" id="signup">Sign up</button></div>
+<p id="error" role="alert"></p>
+</form></dialog>
+<script src="/static/app.js"></script>
+</body></html>
