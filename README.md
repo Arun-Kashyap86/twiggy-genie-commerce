@@ -78,6 +78,8 @@ An optional OpenAI-compatible tool-calling ranker can choose from a shortlist of
 ```bash
 python -m pytest -q
 python evaluate.py --write
+# With the service running, exercise the official HTTP MCP client
+python smoke_mcp.py --url http://127.0.0.1:8000
 ```
 
 The evaluation runs all 40 supplied intents against Genie with fresh users. It confirms only when Genie has shown a preview. Results are in [EVAL_RESULTS.md](EVAL_RESULTS.md) and [eval_results.json](eval_results.json). The report measures local latency and MCP calls. The default deterministic run has zero model API cost. The checks are rule-based and do not establish general language understanding.

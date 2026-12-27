@@ -130,7 +130,10 @@ async def respond(uid, session_id, message):
         async with create_connected_server_and_client_session(mcp) as client:
             async def call(name, args=None):
                 args = args or {}
-                yield_event = {"name":name,"arguments":args}
+                visible = {**args}
+                if "confirmation_id" in visible:
+                    visible["confirmation_id"] = "[redacted]"
+                yield_event = {"name":name,"arguments":visible}
                 trace.append(event("tool",yield_event))
                 result = unpack(await client.call_tool(name,args))
                 return result

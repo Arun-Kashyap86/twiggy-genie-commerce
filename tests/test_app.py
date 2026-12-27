@@ -126,3 +126,15 @@ def test_genie_allergen_and_ambiguity(client):
         events=[json.loads(x[6:]) for x in r.text.splitlines() if x.startswith("data: ")]
         assert "?" in "".join(e["text"] for e in events if e["type"]=="text")
         assert not client.get("/api/cart",headers=headers(t)).json()["items"]
+
+def test_genie_swap_is_less_spicy(client):
+    t=token(client,budget=1000,allergens=[])
+    def chat(message):
+        r=client.post("/api/chat",headers=headers(t),json={"message":message,"session":"swap"})
+        return [json.loads(x[6:]) for x in r.text.splitlines() if x.startswith("data: ")]
+    chat("order spicy paneer under 500")
+    old=client.get("/api/cart",headers=headers(t)).json()["items"][0]
+    events=chat("swap paneer for something less spicy")
+    new=client.get("/api/cart",headers=headers(t)).json()["items"][0]
+    assert new["spice_level"] < old["spice_level"]
+    assert not any(e["type"]=="order" for e in events)
